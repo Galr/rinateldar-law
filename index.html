@@ -67,8 +67,8 @@ h1{font-size:clamp(2.5rem,5.8vw,4.4rem);letter-spacing:-.005em}
 h2{font-size:clamp(2rem,3.8vw,2.9rem)}
 h3{font-size:1.65rem}
 p{margin:0 0 1em;max-width:60ch}
-.skip{position:absolute;inset-inline-start:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;z-index:100}
-.skip:focus{inset-inline-start:8px}
+.skip{position:absolute;inset-inline-start:8px;top:-100px;background:var(--ink);color:#fff;padding:8px 14px;z-index:100}
+.skip:focus{top:8px}
 .ph{outline:1.5px dashed var(--ph);outline-offset:3px}
 
 /* ===== Buttons ===== */
@@ -339,6 +339,11 @@ a{text-underline-offset:.18em;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
 .header-phone,.en-ways a,.contact-list a,.footer a,[href^="tel:"]{font-variant-numeric:tabular-nums}
 .visually-hidden:where(:not(:focus-within,:active)){position:absolute!important;clip-path:inset(50%)!important;overflow:hidden!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;white-space:nowrap!important}
+
+/* ===== Accessibility: reflow at 320px and 200% text (WCAG 1.4.4, 1.4.10) ===== */
+.hero-grid>*,.practices>*,.steps>*,.two-col>*,.packages>*,.areas>*,.about>*,.contact-grid>*,.en-ways>*,.english .svc>*,.facts>*{min-width:0}
+body{overflow-wrap:break-word}
+.btn{max-width:100%;white-space:normal;text-align:center}
 </style>
 </head>
 <body>
@@ -346,7 +351,7 @@ a:hover{text-decoration-thickness:2px}
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="#top" aria-label="רינת אלדר דגן, לראש העמוד">
+    <a class="brand" href="#top">
       <strong>רינת אלדר דגן</strong>
       <span>עורכת דין, נוטריונית ומגשרת</span>
     </a>
@@ -694,10 +699,10 @@ a:hover{text-decoration-thickness:2px}
   </div>
 </footer>
 
-<div class="action-bar">
+<nav class="action-bar" aria-label="פנייה מהירה">
   <a class="btn btn-blue" href="https://wa.me/972523510620?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A2%D7%95%D7%A8%D7%9B%D7%AA%20%D7%94%D7%93%D7%99%D7%9F%20%D7%90%D7%9C%D7%93%D7%A8%20%D7%93%D7%92%D7%9F%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%99%D7%9B%D7%A8%D7%95%D7%AA">וואטסאפ</a>
   <a class="btn btn-outline" href="tel:+972523510620">טלפון</a>
-</div>
+</nav>
 
 <script>
 // Popover polyfill only where the Popover API is missing

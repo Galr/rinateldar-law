@@ -19,8 +19,8 @@ body{margin:0;background:#fff;color:var(--ink);font:18px/1.7 "Assistant","Segoe 
 a{color:var(--blue);text-underline-offset:.18em}
 :focus-visible{outline:3px solid #F2B880;outline-offset:3px;border-radius:3px}
 .wrap{max-width:820px;margin:0 auto;padding:0 22px}
-.skip{position:absolute;inset-inline-start:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;z-index:10}
-.skip:focus{inset-inline-start:8px}
+.skip{position:absolute;inset-inline-start:8px;top:-100px;background:var(--ink);color:#fff;padding:8px 14px;z-index:10}
+.skip:focus{top:8px}
 header{background:var(--door);color:#fff}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px;flex-wrap:wrap}
 .brand{color:#fff;text-decoration:none;line-height:1.1}
@@ -59,12 +59,12 @@ footer p{margin:0}
 <main id="main">
   <div class="wrap">
     <h1>הצהרת נגישות</h1>
-    <p class="updated">עודכנה לאחרונה: 17 בדצמבר 2026</p>
+    <p class="updated">עודכנה לאחרונה: 19 בדצמבר 2026</p>
 
     <p>חשוב לי שכל אדם, כולל אנשים עם מוגבלות, יוכל לקבל מידע על השירותים שלי ולפנות אליי בקלות ובאופן עצמאי.</p>
 
     <h2>רמת הנגישות באתר</h2>
-    <p>האתר הותאם בהתאם לתקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע״ג-2013, ולפי התקן הישראלי ת״י 5568 ברמה AA, המבוסס על הנחיות WCAG. ההתאמות נבדקו בדפדפנים העדכניים (Chrome, Safari, Edge ו-Firefox), במחשב ובטלפון הנייד.</p>
+    <p>האתר הותאם בהתאם לתקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע״ג-2013, ולפי התקן הישראלי ת״י 5568 ברמה AA, המבוסס על הנחיות WCAG. ההתאמות נבדקו בכלי בדיקה אוטומטי ובבדיקה ידנית: ניווט במקלדת, הגדלת טקסט, ריווח טקסט ותצוגה במחשב ובטלפון הנייד.</p>
 
     <h2>התאמות שבוצעו</h2>
     <ul>
@@ -75,6 +75,7 @@ footer p{margin:0}
       <li>טקסט חלופי לתמונות, והסתרת רכיבים קישוטיים מקוראי מסך.</li>
       <li>ניגודיות צבעים גבוהה בין הטקסט לרקע.</li>
       <li>הגדלת טקסט עד 200% בעזרת הדפדפן, בלי לאבד תוכן או תפקוד.</li>
+      <li>הגדלת התצוגה עד 400% (רוחב מסך של 320 פיקסלים) בלי צורך בגלילה לרוחב.</li>
       <li>תצוגה מותאמת לטלפון ולטאבלט, עם כפתורים בגודל נוח למגע.</li>
       <li>בטופס יצירת הקשר: לכל שדה יש תווית, שדות החובה מסומנים, והודעות שגיאה מוקראות על ידי קורא מסך.</li>
       <li>שפת התוכן מוגדרת בקוד, כולל החלק באנגלית, כדי שקורא המסך יקריא כל חלק בשפה הנכונה.</li>
